@@ -8,21 +8,21 @@ public class Main {
 
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("Конвертер температури: Фаренгейт > Цельсій");
+        System.out.println("Конвертер температури: Цельсій > Фаренгейт");
         System.out.println("--------------------------------------------");
-        System.out.println("Введіть температуру в градусах Фаренгейта (F)");
+        System.out.println("Введіть температуру в градусах Цельсій (F)");
 
-        double fahrenheit = scanner.nextDouble();
+        double celsius = scanner.nextDouble();
 
         scanner.close();
 
-        double celsius = (fahrenheit - 32) * 5 / 9;
+        double fahrenheit = (celsius - 9.0 / 5.0) + 32;
 
         String formattedCelsius = String.format("%.2f", celsius);
 
         System.out.println("----------------------------------");
-        System.out.println(fahrenheit + "F (Фаренгейт) = ");
-        System.out.println(formattedCelsius + "C (Цельсый)");
+        System.out.println(fahrenheit + "F (Цельсій) = ");
+        System.out.println(formattedCelsius + "C (Фаренгейт)");
     }
 }
 
